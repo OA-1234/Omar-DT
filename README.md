@@ -4,6 +4,8 @@
 
 This repository contains the implementation of a high-fidelity **Digital Twin** framework for autonomous vehicle navigation. The project integrates **Energy-Aware Model Predictive Control (MPC)** and **Dubins Path Planning** within the **CARLA Simulator** to optimize trajectory tracking and power efficiency in real-time.
 
+> 📄 **Published paper:** "A Verifiable Service-Oriented Industrial Cyber–Physical Systems Framework for Energy-Aware Autonomous Navigation Using a High-Fidelity Cyber–Physical Twin," *Software* (MDPI), vol. 5, no. 3, 2026, with V. R. Sampath Kumar, D. Gouwanda and M. Shanmugavel. [DOI: 10.3390/software5030031](https://doi.org/10.3390/software5030031)
+
 
 
 ## 🏗 System Architecture
